@@ -1,0 +1,90 @@
+body {
+    font-family: Arial,sans-serif;
+    background:#e6e7e8;
+    padding:20px;
+    max-width:400px;
+    margin: auto;
+}
+h2{
+    text-align: center;
+    color: #111827;
+}
+details,
+form,
+a,
+label,
+a {
+    display: block;
+    background:white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid#857d7d;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+input,
+select {
+    width: 100%;
+    padding: 5px;
+    margin-top: 6px;
+    border: 3px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+progress,
+meter {
+    width: 100%;
+    height: 14px;
+}
+
+progress::-webkit-progress-value {
+    background: #7297e6;
+}
+
+meter::-webkit-optimum-value {
+    background: #1fa24f;
+
+}
+
+p[contenteditable] {
+    background: #e8e9eb;
+}
+
+a {
+    text-align: center;
+    background: #cbd5e1;
+    color: #fff;
+    text-decoration: none;
+}
+a:hover {background:#1d4ed8}
+
+.note{
+    background: #fff7ed;
+    border-left:4px solid #e96e17;
+}
+
+form {text-align: center;}
+form input{
+    width:60px;
+    margin: 40px;
+    text-align: center;
+}
+form:before{
+    content :"Qick Calculater";
+    display:block;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+output{
+    font-weight: bold;
+    color:#19ba54;
+    border-bottom: 2px solid #1dca5c;
+    padding:4px;
+}
+

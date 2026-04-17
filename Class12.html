@@ -1,0 +1,66 @@
+<html>
+    <head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="class12.css"
+    </head>
+    <body>
+    <h2>Student portal</h2>    <details>
+        <summary>Student Menu</summary>
+        <ul>
+        <li>Profile</li>
+        <li>Courses</li>
+        <li>Results</li>
+        </ul>
+    </details>
+    <label>
+       Select Courses:
+       <input list="Courses" placeholder="Start typing..." autocomplete="off">
+    </label>
+    <datalist id="Courses">
+    <option value="Python">
+    <option value="Java script">
+    <option value="wed Development">
+    <option value="Data Science">
+    </datalist>
+    <br>
+    <label>Course Section<label>
+    <section>
+    <option>Python</option>
+    <option>Java</option>
+    <option>HTML</option>
+    </section>
+    
+
+
+
+
+<p>Course Completion:</p>
+<progress value="75" max="100"></progress>
+
+<p>Performace Level:</p>
+<meter value="0.8">80%</meter>
+<p contenteditable="true" spellcheck="true">
+    Click here to edit your intoduction...
+</p>
+
+
+<form oninput="result.value = Number(a.value) + Number (b.value)">
+    <input type="number" id="a"> +
+    <input type="number" id="b">
+    =
+    <output name="result"></output>
+    </form>
+
+
+
+    <p hidden> This message is hidden using HTML only.</p>
+
+    
+
+
+    <a href="sample.pdf" download> Download Course Material</a>
+    <template id="notTemplate">
+    <p class="note"> This is a rusable note </p>
+    </template>
+</body>
+</html>
